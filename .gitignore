@@ -18,6 +18,9 @@ runs/
 output_videos/*
 !output_videos/.gitkeep
 
+# Keep original high-resolution demo exports local
+video/*.mov
+
 # Input footage is intentionally kept out of Git
 input_videos/*
 !input_videos/.gitkeep

@@ -2,13 +2,9 @@
 
 Computer-vision pipeline that turns broadcast soccer footage into player-level tracking and match analytics. The system detects and tracks players, referees, and the ball; separates teams by uniform color; estimates camera motion; maps movement into pitch coordinates; and overlays possession, speed, and distance metrics on the final video.
 
-![Soccer analytics output showing tracked players, speed, distance, possession, and camera movement](deliverables/presentation_screenshots/sportanalytics_left_goalkeeper_possession.png)
+[![Animated soccer analytics demo showing tracked players, speed, distance, possession, and camera movement](video/demo-preview.gif)](video/demo.mp4?raw=1)
 
-<!--
-DEMO VIDEO: After pushing your demo video to GitHub, edit this README and paste
-the GitHub-generated video URL directly beneath the screenshot above. GitHub
-creates the URL when you drag an MP4 into the README editor.
--->
+**[▶ Watch the full 26-second demo](video/demo.mp4?raw=1)**
 
 ## What it does
 
