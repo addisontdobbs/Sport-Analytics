@@ -1,0 +1,39 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# IDE and operating-system files
+.DS_Store
+.idea/
+.vscode/
+
+# Local build and render artifacts
+.artifact_build/
+runs/
+
+# Generated videos and images
+output_videos/*
+!output_videos/.gitkeep
+
+# Input footage is intentionally kept out of Git
+input_videos/*
+!input_videos/.gitkeep
+
+# Cached inference data
+stubs/*.pkl
+tracks*.pkl
+
+# Downloadable raw training export (keep training notebooks)
+training/football-players-detection-1/
+
+# Model checkpoints: keep only the portfolio model through Git LFS
+*.pt
+!models/best.pt
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
