@@ -68,26 +68,6 @@ Python, Ultralytics YOLO, Supervision/ByteTrack, OpenCV, NumPy, pandas, and scik
 └── deliverables/                   # Portfolio-ready result imagery
 ```
 
-## Run locally
-
-The pipeline expects Python 3.10 or newer and an input clip at `input_videos/08fd33_4.mp4`.
-
-```bash
-git clone https://github.com/addisontdobbs/Sport-Analytics.git
-cd Sport-Analytics
-
-python -m venv .venv
-source .venv/bin/activate       # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-
-# Add your input clip at input_videos/08fd33_4.mp4, then run:
-python main.py
-```
-
-The annotated result is written to `output_videos/output_video.mp4`. The first run performs detection and tracking; subsequent local runs can reuse generated pickle caches.
-
-> The perspective-transform points and camera feature mask are calibrated for the example broadcast angle. New camera views may require updating the coordinates in `view_transformer/view_transformer.py` and `camera_movement_estimator/camera_movement_estimator.py`.
-
 ## Model and data
 
 The custom detector was trained on the [Football Players Detection dataset on Roboflow Universe](https://universe.roboflow.com/roboflow-jvuqo/football-players-detection-3zvbc), which contains labeled player, goalkeeper, referee, and ball examples and is published under CC BY 4.0.
